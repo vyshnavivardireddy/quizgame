@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="quiz-box">
+      <h1>Quiz Game</h1>
+
+      <div id="question-box">
+        <h2 id="question">Question Text</h2>
+
+        <div class="options">
+          <button class="option-btn"></button>
+          <button class="option-btn"></button>
+          <button class="option-btn"></button>
+          <button class="option-btn"></button>
+        </div>
+
+        <button id="next-btn">Next</button>
+      </div>
+
+      <div id="result-box" class="hide">
+        <h2>Your Score</h2>
+        <h1 id="score"></h1>
+        <button onclick="restartQuiz()">Play Again</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
